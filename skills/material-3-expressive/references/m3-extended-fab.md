@@ -2,7 +2,7 @@
 
 Source URL:
 https://m3.material.io/components/extended-fab/overview
-Generated: 2026-11-23
+Generated: 2026-11-30
 
 Extracted guidance
 - Use for the most common or important action on a screen
