@@ -2,7 +2,7 @@
 
 Source URL:
 https://m3.material.io/styles/elevation/overview
-Generated: 2026-11-23
+Generated: 2026-12-07
 
 Extracted guidance
 - Elevation is applied to all surfaces and components
@@ -17,7 +17,7 @@ Extracted guidance
 - Shadows: Instead of applying shadows by default to all levels, use shadows only when required to create additional protection against a background or to encourage interaction
 - Color: New color mappings and compatibility with dynamic color
 - Levels: Elevation is now described in terms of levels
-- All surfaces and components have elevation values
+- All surfaces & components have elevation values
 - Allow surfaces to move in front of and behind other surfaces, such as content scrolling behind app bars
 - Reflect spatial relationships, such as how a FAB's shadow indicates it's separate from a card collection
 - Focus attention on the highest elevation, such as a dialog temporarily appearing in front of other surfaces
@@ -40,5 +40,5 @@ Extracted guidance
 - Encourage interaction Elements can temporarily lift on focus, selection, or another kind of interaction, like swipe. A raised element can also lower when a higher element appears.
 - A scrim can bring focus to specific elements by increasing the visual contrast of a large layered surface. Use the scrim beneath elements like modals and expanded navigation menus. Scrims use the scrim color role at an opacity of 32%.
 - Elevation levels can be implemented with tokens. Surface tint color is deprecated. Use elevation level tokens (0-5) instead. Learn more about design tokens
-- Most components have a default elevation. Component elevation is only used to determine where the component sits in relation to other components, including when hovered or focused (which usually raises elevation by one level). Elevation has no shadow or value of its own by default.
-- Resting level Component DP Height 5 (not assigned as resting level) 12dp 4 (not assigned as resting level) 8dp 3 Date pickers Dialogs (modal) Extended FAB FAB FAB menu (close button) Search Time pickers 6dp 2 App bar (scrolled) Menu Navigation bar Rich tooltip Toolbar 3dp 1 Banner Bottom sheet (modal) Button (elevated) Card (elevated) Chips (elevated) Navigation drawer (modal) Side sheet (modal) 1dp 0 App bar (not scrolled) Buttons (filled, tonal, outlined) Button groups Cards (filled, outlined) Carousel Chips Dialog (full-screen) Extended FAB (in navigation rail) FAB (in navigation rail) FAB menu (list items) Icon buttons List Navigation rail Segmented button Side sheet (docked) Slider Split button Tabs 0dp
+- Most components have a default elevation. Component elevation is only used to determine where the component sits in relation to other components, including when hovered or focused, which usually raises elevation by one level. Elevation has no shadow or value of its own by default.
+- Resting level Component dp height 5 (not assigned as resting level) 12dp 4 (not assigned as resting level) 8dp 3 Date pickers Dialogs (modal) Extended FAB FAB FAB menu (close button) Search Time pickers 6dp 2 App bar (scrolled) Menu Navigation bar Rich tooltip Toolbar 3dp 1 Banner Bottom sheet (modal) Button (elevated) Card (elevated) Chips (elevated) Navigation drawer (modal) Side sheet (modal) 1dp 0 App bar (not scrolled) Buttons (filled, tonal, outlined) Button groups Cards (filled, outlined) Carousel Chips Dialog (full-screen) Extended FAB (in navigation rail) FAB (in navigation rail) FAB menu (list items) Icon buttons List Navigation rail Segmented button Side sheet (docked) Slider Split button Tabs 0dp
