@@ -2,7 +2,7 @@
 
 Source URL:
 https://m3.material.io/styles/typography/overview
-Generated: 2026-11-23
+Generated: 2026-12-07
 
 Extracted guidance
 - Use variable fonts for more control over expression in editorial treatments
