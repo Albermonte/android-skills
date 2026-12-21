@@ -2,7 +2,7 @@
 
 Source URL:
 https://m3.material.io/styles/shape/morph
-Generated: 2026-12-15
+Generated: 2026-12-21
 
 Extracted guidance
 - Use abstract shapes thoughtfully to add emphasis and decorative flair

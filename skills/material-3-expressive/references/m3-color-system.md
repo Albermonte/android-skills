@@ -2,7 +2,7 @@
 
 Source URL:
 https://m3.material.io/styles/color/system/overview
-Generated: 2026-12-15
+Generated: 2026-12-21
 
 Extracted guidance
 - Built-in set of accessible color relationships
