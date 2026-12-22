@@ -2,7 +2,7 @@
 
 Source URL:
 https://m3.material.io/components/loading-indicator/overview
-Generated: 2026-12-15
+Generated: 2026-12-21
 
 Extracted guidance
 - Recommended as a replacement for indeterminate circular progress indicators
