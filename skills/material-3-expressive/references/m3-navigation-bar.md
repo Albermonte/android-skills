@@ -2,7 +2,7 @@
 
 Source URL:
 https://m3.material.io/components/navigation-bar/overview
-Generated: 2026-12-21
+Generated: 2026-12-28
 
 Extracted guidance
 - Use navigation bars in compact or medium breakpoints

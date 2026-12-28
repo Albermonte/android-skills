@@ -3,7 +3,7 @@
 Source URLs:
 - https://m3.material.io/components/bottom-sheets/overview
 - https://m3.material.io/components/side-sheets/overview
-Generated: 2026-12-21
+Generated: 2026-12-28
 
 Extracted guidance
 - Use bottom sheets at compact and medium breakpoints

@@ -2,7 +2,7 @@
 
 Source URL:
 https://m3.material.io/components/split-button/overview
-Generated: 2026-12-21
+Generated: 2026-12-28
 
 Extracted guidance
 - Use to show an action with a menu of related actions
